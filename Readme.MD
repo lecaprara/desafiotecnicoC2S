@@ -31,6 +31,11 @@ docker-compose build
 
 💡 Observação: É necessário estar em uma máquina Linux ou ter o Docker Desktop instalado e em execução caso esteja em uma máquina Windows.
 
+3. Rodando o container
+~~~ bash
+docker-compose up
+~~~
+
 ---
 
 ### ⚙️ Preparação do Banco de Dado
