@@ -53,7 +53,7 @@ docker-compose exec carfinder python app/agent.py
 ~~~
 Você pode fazer perguntas como:  
 
-- Quero um sedã elétrico branco barato  
+- Quero um sedan elétrico branco barato  
 - Quero um hatch manual diesel azul recente
 
 O agente irá interpretar sua solicitação e buscar os veículos correspondentes.
