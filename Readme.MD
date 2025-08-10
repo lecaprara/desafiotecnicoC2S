@@ -1,8 +1,11 @@
-📘 Teste técnico
-🚀 Visão Geral
-Este projeto é uma aplicação desenvolvida em Python e Docker, criada como resposta ao teste técnico proposto pela C2S. A aplicação permite interações em linguagem natural para busca de veículos com base em características específicas
+# 📘 Teste técnico  
+## 🚀 Visão Geral  
+Este projeto é uma aplicação desenvolvida em Python e Docker, criada como resposta ao teste técnico proposto pela C2S.  
+A aplicação permite interações em linguagem natural para busca de veículos com base em características específicas  
 
-🛠️ Tecnologias Utilizadas
+---
+
+### 🛠️ Tecnologias Utilizadas
 
 - Python 3.11+
 - Docker
@@ -10,29 +13,50 @@ Este projeto é uma aplicação desenvolvida em Python e Docker, criada como res
 - SQLite
 - Pytest (para testes)
 
-📦 Instalação
-Clone o repositório:
+---
+
+### 📦 Instalação e Execução
+
+1. Clone o repositório
+
+~~~ bash
 git clone https://github.com/lecaprara/desafiotecnicoC2S.git
 cd desafiotecnicoC2S
+~~~
 
-Rode o build do Docker:
+2. Build do ambiente com Docker
+~~~ bash
 docker-compose build
+~~~
 
-\*Lembrando que será necessário rodar em uma máquina Linux ou ter o Docker Desktop instalado e rodando na máquina
+💡 Observação: É necessário estar em uma máquina Linux ou ter o Docker Desktop instalado e em execução caso esteja em uma máquina Windows.
 
-Antes de rodar o projeto:
+---
 
-- Rode o cars_fake.py para alimentar a base com os carros fakes.
-  docker-compose exec carfinder python app/cars_fake.py
+### ⚙️ Preparação do Banco de Dado
+Antes de iniciar a aplicação, alimente a base com dados fictícios de veículos rodando o cars_fake.py
+~~~ bash
+docker-compose exec carfinder python app/cars_fake.py
+~~~
 
-Rodando o projeto:
+---
 
-- Depois disso, rode o agent e comece a interagir com ele.
-  docker-compose exec carfinder python app/agent.py
-  Diga coisas como:
-  Quero um sedã elétrico branco
-  Ou
-  Quero um hatch manual diesel azul
+### 🧠 Interagindo com o Agente
+Após popular o banco, execute o agente para começar a interação:  
+~~~ bash
+docker-compose exec carfinder python app/agent.py  
+~~~
+Você pode fazer perguntas como:  
 
-Rodando os testes
+- Quero um sedã elétrico branco
+- Quero um hatch manual diesel azul  
+
+O agente irá interpretar sua solicitação e buscar os veículos correspondentes.
+
+---
+
+### 🧪 Executando os Testes
+Para rodar os testes automatizados:  
+~~~ bash
 docker-compose exec carfinder pytest
+~~~
