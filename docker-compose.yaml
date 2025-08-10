@@ -1,0 +1,10 @@
+services:
+  carfinder:
+    build: .
+    container_name: carfinder_app
+    volumes:
+      - .:/app
+    stdin_open: true
+    tty: true
+    command: tail -f /dev/null
+
