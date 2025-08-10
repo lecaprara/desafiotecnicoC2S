@@ -5,7 +5,7 @@ nlp = spacy.load("pt_core_news_sm")
 
 BRANDS = ['toyota', 'ford', 'chevrolet', 'honda', 'volkswagen']
 FUEL_TYPES = ['gasolina', 'etanol', 'diesel', 'elétrico']
-BODY_STYLES = ['suv', 'sedã', 'hatch', 'picape', 'perua']
+BODY_STYLES = ['suv', 'sedan', 'hatch', 'picape', 'perua']
 TRANSMISSIONS = ['automático', 'manual']
 COLORS = ['preto', 'branco', 'prata', 'azul', 'vermelho']
 
@@ -40,11 +40,9 @@ def parse_user_input(text):
             if match:
                 filters['year'] = int(match.group())
 
-    if "econômico" in text or "não beba muito" in text:
-        filters['economy'] = True
-    if "modelo novo" in text or "recente" in text:
+    if "recente" in text:
         filters['recent'] = True
-    if "barato" in text or "não muito caro" in text:
+    if "barato" in text:
         filters['budget'] = True
 
     return filters
